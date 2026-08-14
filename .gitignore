@@ -1,0 +1,32 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+venv/
+.env
+*.egg-info/
+.pytest_cache/
+*.pyc
+
+# --- Node ---
+node_modules/
+dist/
+.vite/
+
+# --- ERPForge runtime artefacts ---
+backend/output/
+backend/schema_cache/
+backend/logs/
+backend/.venv/
+backend/.env
+backend/schema_cache/webdocs/
+!backend/output/.gitkeep
+!backend/schema_cache/.gitkeep
+!backend/logs/.gitkeep
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

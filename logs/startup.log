@@ -1,0 +1,770 @@
+ 
+ERPForge startup Sat 08/01/2026  5:20:39.89 
+[ 5:20:39.90] Creating venv 
+Python was not found; run without arguments to install from the Microsoft Store, or disable this shortcut from Settings > Apps > Advanced app settings > App execution aliases.
+[ 5:20:39.90] FAILED: venv 
+ 
+ERPForge startup Sat 08/01/2026  5:25:03.79 
+[ 5:25:03.81] Creating venv 
+[ 5:25:03.82] OK: venv created 
+[ 5:25:21.69] Running pip install 
+Requirement already satisfied: pip in c:\bitsproject\erpforge\backend\.venv\lib\site-packages (22.3)
+Collecting pip
+  Downloading pip-26.2-py3-none-any.whl (1.8 MB)
+     ---------------------------------------- 1.8/1.8 MB 14.4 MB/s eta 0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 22.3
+    Uninstalling pip-22.3:
+      Successfully uninstalled pip-22.3
+Successfully installed pip-26.2
+Collecting fastapi==0.115.0 (from -r backend\requirements.txt (line 2))
+  Downloading fastapi-0.115.0-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.32.0 (from uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Downloading uvicorn-0.32.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting pydantic==2.9.2 (from -r backend\requirements.txt (line 4))
+  Downloading pydantic-2.9.2-py3-none-any.whl.metadata (149 kB)
+Collecting pydantic-settings==2.6.0 (from -r backend\requirements.txt (line 5))
+  Downloading pydantic_settings-2.6.0-py3-none-any.whl.metadata (3.5 kB)
+Collecting python-multipart==0.0.12 (from -r backend\requirements.txt (line 6))
+  Downloading python_multipart-0.0.12-py3-none-any.whl.metadata (1.9 kB)
+Collecting numpy==2.2.3 (from -r backend\requirements.txt (line 9))
+  Downloading numpy-2.2.3-cp311-cp311-win_amd64.whl.metadata (60 kB)
+Collecting langchain==0.3.14 (from -r backend\requirements.txt (line 10))
+  Downloading langchain-0.3.14-py3-none-any.whl.metadata (7.1 kB)
+Collecting langchain-core==0.3.29 (from -r backend\requirements.txt (line 11))
+  Downloading langchain_core-0.3.29-py3-none-any.whl.metadata (6.3 kB)
+Collecting langchain-ollama==0.2.2 (from -r backend\requirements.txt (line 13))
+  Downloading langchain_ollama-0.2.2-py3-none-any.whl.metadata (1.9 kB)
+Collecting duckduckgo-search==6.3.0 (from -r backend\requirements.txt (line 16))
+  Downloading duckduckgo_search-6.3.0-py3-none-any.whl.metadata (25 kB)
+Collecting pyodbc==5.2.0 (from -r backend\requirements.txt (line 19))
+  Downloading pyodbc-5.2.0-cp311-cp311-win_amd64.whl.metadata (2.8 kB)
+Collecting networkx==3.4.2 (from -r backend\requirements.txt (line 22))
+  Downloading networkx-3.4.2-py3-none-any.whl.metadata (6.3 kB)
+Collecting sqlfluff==3.2.4 (from -r backend\requirements.txt (line 25))
+  Downloading sqlfluff-3.2.4-py3-none-any.whl.metadata (11 kB)
+Collecting sqlparse==0.5.1 (from -r backend\requirements.txt (line 26))
+  Downloading sqlparse-0.5.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting pypdf==5.1.0 (from -r backend\requirements.txt (line 29))
+  Downloading pypdf-5.1.0-py3-none-any.whl.metadata (7.2 kB)
+Collecting pdfplumber==0.11.4 (from -r backend\requirements.txt (line 30))
+  Downloading pdfplumber-0.11.4-py3-none-any.whl.metadata (41 kB)
+Collecting python-docx==1.1.2 (from -r backend\requirements.txt (line 31))
+  Downloading python_docx-1.1.2-py3-none-any.whl.metadata (2.0 kB)
+Collecting openpyxl==3.1.5 (from -r backend\requirements.txt (line 32))
+  Downloading openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pandas==2.2.3 (from -r backend\requirements.txt (line 33))
+  Downloading pandas-2.2.3-cp311-cp311-win_amd64.whl.metadata (19 kB)
+Collecting beautifulsoup4==4.12.3 (from -r backend\requirements.txt (line 34))
+  Downloading beautifulsoup4-4.12.3-py3-none-any.whl.metadata (3.8 kB)
+Collecting pyyaml==6.0.2 (from -r backend\requirements.txt (line 35))
+  Downloading PyYAML-6.0.2-cp311-cp311-win_amd64.whl.metadata (2.1 kB)
+Collecting lxml==5.3.0 (from -r backend\requirements.txt (line 36))
+  Downloading lxml-5.3.0-cp311-cp311-win_amd64.whl.metadata (3.9 kB)
+Collecting python-dotenv==1.0.1 (from -r backend\requirements.txt (line 39))
+  Downloading python_dotenv-1.0.1-py3-none-any.whl.metadata (23 kB)
+Collecting httpx==0.27.2 (from -r backend\requirements.txt (line 40))
+  Downloading httpx-0.27.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting tenacity==9.0.0 (from -r backend\requirements.txt (line 41))
+  Downloading tenacity-9.0.0-py3-none-any.whl.metadata (1.2 kB)
+Collecting rank-bm25==0.2.2 (from -r backend\requirements.txt (line 45))
+  Downloading rank_bm25-0.2.2-py3-none-any.whl.metadata (3.2 kB)
+Collecting sentence-transformers==3.3.1 (from -r backend\requirements.txt (line 49))
+  Downloading sentence_transformers-3.3.1-py3-none-any.whl.metadata (10 kB)
+Collecting faiss-cpu>=1.9.0.post1 (from -r backend\requirements.txt (line 50))
+  Downloading faiss_cpu-1.14.3-cp311-cp311-win_amd64.whl.metadata (7.8 kB)
+Collecting psutil==6.1.0 (from -r backend\requirements.txt (line 53))
+  Downloading psutil-6.1.0-cp37-abi3-win_amd64.whl.metadata (23 kB)
+Collecting starlette<0.39.0,>=0.37.2 (from fastapi==0.115.0->-r backend\requirements.txt (line 2))
+  Downloading starlette-0.38.6-py3-none-any.whl.metadata (6.0 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi==0.115.0->-r backend\requirements.txt (line 2))
+  Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting annotated-types>=0.6.0 (from pydantic==2.9.2->-r backend\requirements.txt (line 4))
+  Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.23.4 (from pydantic==2.9.2->-r backend\requirements.txt (line 4))
+  Downloading pydantic_core-2.23.4-cp311-none-win_amd64.whl.metadata (6.7 kB)
+Collecting click>=7.0 (from uvicorn==0.32.0->uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Downloading click-8.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn==0.32.0->uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting SQLAlchemy<3,>=1.4 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading sqlalchemy-2.0.51-cp311-cp311-win_amd64.whl.metadata (9.8 kB)
+Collecting aiohttp<4.0.0,>=3.8.3 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading aiohttp-3.14.3-cp311-cp311-win_amd64.whl.metadata (8.5 kB)
+Collecting langchain-text-splitters<0.4.0,>=0.3.3 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading langchain_text_splitters-0.3.11-py3-none-any.whl.metadata (1.8 kB)
+Collecting langsmith<0.3,>=0.1.17 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading langsmith-0.2.11-py3-none-any.whl.metadata (14 kB)
+INFO: pip is looking at multiple versions of langchain to determine which version is compatible with other requirements. This could take a while.
+ERROR: Cannot install -r backend\requirements.txt (line 10) and numpy==2.2.3 because these package versions have conflicting dependencies.
+
+The conflict is caused by:
+    The user requested numpy==2.2.3
+    langchain 0.3.14 depends on numpy<2 and >=1.22.4; python_version < "3.12"
+
+Additionally, some packages in these conflicts have no matching distributions available for your environment:
+    numpy
+
+To fix this you could try to:
+1. loosen the range of package versions you've specified
+2. remove package versions to allow pip to attempt to solve the dependency conflict
+
+ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
+[ 5:25:21.69] FAILED: pip install 
+ 
+ERPForge startup Sat 08/01/2026  5:33:11.38 
+[ 5:33:11.41] OK: venv exists 
+[ 5:33:12.04] Running pip install 
+Requirement already satisfied: pip in .\backend\.venv\Lib\site-packages (26.2)
+Collecting fastapi==0.115.0 (from -r backend\requirements.txt (line 2))
+  Using cached fastapi-0.115.0-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.32.0 (from uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Using cached uvicorn-0.32.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting pydantic==2.9.2 (from -r backend\requirements.txt (line 4))
+  Using cached pydantic-2.9.2-py3-none-any.whl.metadata (149 kB)
+Collecting pydantic-settings==2.6.0 (from -r backend\requirements.txt (line 5))
+  Using cached pydantic_settings-2.6.0-py3-none-any.whl.metadata (3.5 kB)
+Collecting python-multipart==0.0.12 (from -r backend\requirements.txt (line 6))
+  Using cached python_multipart-0.0.12-py3-none-any.whl.metadata (1.9 kB)
+Collecting numpy==2.2.3 (from -r backend\requirements.txt (line 9))
+  Using cached numpy-2.2.3-cp311-cp311-win_amd64.whl.metadata (60 kB)
+Collecting langchain==0.3.14 (from -r backend\requirements.txt (line 10))
+  Using cached langchain-0.3.14-py3-none-any.whl.metadata (7.1 kB)
+Collecting langchain-core==0.3.29 (from -r backend\requirements.txt (line 11))
+  Using cached langchain_core-0.3.29-py3-none-any.whl.metadata (6.3 kB)
+Collecting langchain-ollama==0.2.2 (from -r backend\requirements.txt (line 13))
+  Using cached langchain_ollama-0.2.2-py3-none-any.whl.metadata (1.9 kB)
+Collecting duckduckgo-search==6.3.0 (from -r backend\requirements.txt (line 16))
+  Using cached duckduckgo_search-6.3.0-py3-none-any.whl.metadata (25 kB)
+Collecting pyodbc==5.2.0 (from -r backend\requirements.txt (line 19))
+  Using cached pyodbc-5.2.0-cp311-cp311-win_amd64.whl.metadata (2.8 kB)
+Collecting networkx==3.4.2 (from -r backend\requirements.txt (line 22))
+  Using cached networkx-3.4.2-py3-none-any.whl.metadata (6.3 kB)
+Collecting sqlfluff==3.2.4 (from -r backend\requirements.txt (line 25))
+  Using cached sqlfluff-3.2.4-py3-none-any.whl.metadata (11 kB)
+Collecting sqlparse==0.5.1 (from -r backend\requirements.txt (line 26))
+  Using cached sqlparse-0.5.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting pypdf==5.1.0 (from -r backend\requirements.txt (line 29))
+  Using cached pypdf-5.1.0-py3-none-any.whl.metadata (7.2 kB)
+Collecting pdfplumber==0.11.4 (from -r backend\requirements.txt (line 30))
+  Using cached pdfplumber-0.11.4-py3-none-any.whl.metadata (41 kB)
+Collecting python-docx==1.1.2 (from -r backend\requirements.txt (line 31))
+  Using cached python_docx-1.1.2-py3-none-any.whl.metadata (2.0 kB)
+Collecting openpyxl==3.1.5 (from -r backend\requirements.txt (line 32))
+  Using cached openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pandas==2.2.3 (from -r backend\requirements.txt (line 33))
+  Using cached pandas-2.2.3-cp311-cp311-win_amd64.whl.metadata (19 kB)
+Collecting beautifulsoup4==4.12.3 (from -r backend\requirements.txt (line 34))
+  Using cached beautifulsoup4-4.12.3-py3-none-any.whl.metadata (3.8 kB)
+Collecting pyyaml==6.0.2 (from -r backend\requirements.txt (line 35))
+  Using cached PyYAML-6.0.2-cp311-cp311-win_amd64.whl.metadata (2.1 kB)
+Collecting lxml==5.3.0 (from -r backend\requirements.txt (line 36))
+  Using cached lxml-5.3.0-cp311-cp311-win_amd64.whl.metadata (3.9 kB)
+Collecting python-dotenv==1.0.1 (from -r backend\requirements.txt (line 39))
+  Using cached python_dotenv-1.0.1-py3-none-any.whl.metadata (23 kB)
+Collecting httpx==0.27.2 (from -r backend\requirements.txt (line 40))
+  Using cached httpx-0.27.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting tenacity==9.0.0 (from -r backend\requirements.txt (line 41))
+  Using cached tenacity-9.0.0-py3-none-any.whl.metadata (1.2 kB)
+Collecting rank-bm25==0.2.2 (from -r backend\requirements.txt (line 45))
+  Using cached rank_bm25-0.2.2-py3-none-any.whl.metadata (3.2 kB)
+Collecting sentence-transformers==3.3.1 (from -r backend\requirements.txt (line 49))
+  Using cached sentence_transformers-3.3.1-py3-none-any.whl.metadata (10 kB)
+Collecting faiss-cpu>=1.9.0.post1 (from -r backend\requirements.txt (line 50))
+  Using cached faiss_cpu-1.14.3-cp311-cp311-win_amd64.whl.metadata (7.8 kB)
+Collecting psutil==6.1.0 (from -r backend\requirements.txt (line 53))
+  Using cached psutil-6.1.0-cp37-abi3-win_amd64.whl.metadata (23 kB)
+Collecting starlette<0.39.0,>=0.37.2 (from fastapi==0.115.0->-r backend\requirements.txt (line 2))
+  Using cached starlette-0.38.6-py3-none-any.whl.metadata (6.0 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi==0.115.0->-r backend\requirements.txt (line 2))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting annotated-types>=0.6.0 (from pydantic==2.9.2->-r backend\requirements.txt (line 4))
+  Using cached annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.23.4 (from pydantic==2.9.2->-r backend\requirements.txt (line 4))
+  Using cached pydantic_core-2.23.4-cp311-none-win_amd64.whl.metadata (6.7 kB)
+Collecting click>=7.0 (from uvicorn==0.32.0->uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Using cached click-8.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn==0.32.0->uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting SQLAlchemy<3,>=1.4 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Using cached sqlalchemy-2.0.51-cp311-cp311-win_amd64.whl.metadata (9.8 kB)
+Collecting aiohttp<4.0.0,>=3.8.3 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Using cached aiohttp-3.14.3-cp311-cp311-win_amd64.whl.metadata (8.5 kB)
+Collecting langchain-text-splitters<0.4.0,>=0.3.3 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Using cached langchain_text_splitters-0.3.11-py3-none-any.whl.metadata (1.8 kB)
+Collecting langsmith<0.3,>=0.1.17 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Using cached langsmith-0.2.11-py3-none-any.whl.metadata (14 kB)
+INFO: pip is looking at multiple versions of langchain to determine which version is compatible with other requirements. This could take a while.
+ERROR: Cannot install -r backend\requirements.txt (line 10) and numpy==2.2.3 because these package versions have conflicting dependencies.
+
+The conflict is caused by:
+    The user requested numpy==2.2.3
+    langchain 0.3.14 depends on numpy<2 and >=1.22.4; python_version < "3.12"
+
+Additionally, some packages in these conflicts have no matching distributions available for your environment:
+    numpy
+
+To fix this you could try to:
+1. loosen the range of package versions you've specified
+2. remove package versions to allow pip to attempt to solve the dependency conflict
+
+ERROR: ResolutionImpossible: for help visit https://pip.pypa.io/en/latest/topics/dependency-resolution/#dealing-with-dependency-conflicts
+[ 5:33:12.04] FAILED: pip install 
+ 
+ERPForge startup Sat 08/01/2026  8:24:06.85 
+[ 8:24:06.89] Creating venv 
+[ 8:24:06.89] OK: venv created 
+[ 8:24:18.56] Running pip install 
+Requirement already satisfied: pip in c:\bitsproject\erpforge\backend\.venv\lib\site-packages (25.2)
+Collecting pip
+  Downloading pip-26.2-py3-none-any.whl.metadata (4.6 kB)
+Downloading pip-26.2-py3-none-any.whl (1.8 MB)
+   ---------------------------------------- 1.8/1.8 MB 14.7 MB/s  0:00:00
+Installing collected packages: pip
+  Attempting uninstall: pip
+    Found existing installation: pip 25.2
+    Uninstalling pip-25.2:
+      Successfully uninstalled pip-25.2
+Successfully installed pip-26.2
+Collecting fastapi==0.115.0 (from -r backend\requirements.txt (line 2))
+  Using cached fastapi-0.115.0-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.32.0 (from uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Using cached uvicorn-0.32.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting pydantic==2.9.2 (from -r backend\requirements.txt (line 4))
+  Using cached pydantic-2.9.2-py3-none-any.whl.metadata (149 kB)
+Collecting pydantic-settings==2.6.0 (from -r backend\requirements.txt (line 5))
+  Using cached pydantic_settings-2.6.0-py3-none-any.whl.metadata (3.5 kB)
+Collecting python-multipart==0.0.12 (from -r backend\requirements.txt (line 6))
+  Using cached python_multipart-0.0.12-py3-none-any.whl.metadata (1.9 kB)
+Collecting numpy==2.2.3 (from -r backend\requirements.txt (line 9))
+  Downloading numpy-2.2.3-cp313-cp313-win_amd64.whl.metadata (60 kB)
+Collecting langchain==0.3.14 (from -r backend\requirements.txt (line 10))
+  Using cached langchain-0.3.14-py3-none-any.whl.metadata (7.1 kB)
+Collecting langchain-core==0.3.29 (from -r backend\requirements.txt (line 11))
+  Using cached langchain_core-0.3.29-py3-none-any.whl.metadata (6.3 kB)
+Collecting langchain-ollama==0.2.2 (from -r backend\requirements.txt (line 13))
+  Using cached langchain_ollama-0.2.2-py3-none-any.whl.metadata (1.9 kB)
+Collecting duckduckgo-search==6.3.0 (from -r backend\requirements.txt (line 16))
+  Using cached duckduckgo_search-6.3.0-py3-none-any.whl.metadata (25 kB)
+Collecting pyodbc==5.2.0 (from -r backend\requirements.txt (line 19))
+  Downloading pyodbc-5.2.0-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Collecting networkx==3.4.2 (from -r backend\requirements.txt (line 22))
+  Using cached networkx-3.4.2-py3-none-any.whl.metadata (6.3 kB)
+Collecting sqlfluff==3.2.4 (from -r backend\requirements.txt (line 25))
+  Using cached sqlfluff-3.2.4-py3-none-any.whl.metadata (11 kB)
+Collecting sqlparse==0.5.1 (from -r backend\requirements.txt (line 26))
+  Using cached sqlparse-0.5.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting pypdf==5.1.0 (from -r backend\requirements.txt (line 29))
+  Using cached pypdf-5.1.0-py3-none-any.whl.metadata (7.2 kB)
+Collecting pdfplumber==0.11.4 (from -r backend\requirements.txt (line 30))
+  Using cached pdfplumber-0.11.4-py3-none-any.whl.metadata (41 kB)
+Collecting python-docx==1.1.2 (from -r backend\requirements.txt (line 31))
+  Using cached python_docx-1.1.2-py3-none-any.whl.metadata (2.0 kB)
+Collecting openpyxl==3.1.5 (from -r backend\requirements.txt (line 32))
+  Using cached openpyxl-3.1.5-py2.py3-none-any.whl.metadata (2.5 kB)
+Collecting pandas==2.2.3 (from -r backend\requirements.txt (line 33))
+  Downloading pandas-2.2.3-cp313-cp313-win_amd64.whl.metadata (19 kB)
+Collecting beautifulsoup4==4.12.3 (from -r backend\requirements.txt (line 34))
+  Using cached beautifulsoup4-4.12.3-py3-none-any.whl.metadata (3.8 kB)
+Collecting pyyaml==6.0.2 (from -r backend\requirements.txt (line 35))
+  Downloading PyYAML-6.0.2-cp313-cp313-win_amd64.whl.metadata (2.1 kB)
+Collecting lxml==5.3.0 (from -r backend\requirements.txt (line 36))
+  Downloading lxml-5.3.0-cp313-cp313-win_amd64.whl.metadata (3.9 kB)
+Collecting python-dotenv==1.0.1 (from -r backend\requirements.txt (line 39))
+  Using cached python_dotenv-1.0.1-py3-none-any.whl.metadata (23 kB)
+Collecting httpx==0.27.2 (from -r backend\requirements.txt (line 40))
+  Using cached httpx-0.27.2-py3-none-any.whl.metadata (7.1 kB)
+Collecting tenacity==9.0.0 (from -r backend\requirements.txt (line 41))
+  Using cached tenacity-9.0.0-py3-none-any.whl.metadata (1.2 kB)
+Collecting rank-bm25==0.2.2 (from -r backend\requirements.txt (line 45))
+  Using cached rank_bm25-0.2.2-py3-none-any.whl.metadata (3.2 kB)
+Collecting sentence-transformers==3.3.1 (from -r backend\requirements.txt (line 49))
+  Using cached sentence_transformers-3.3.1-py3-none-any.whl.metadata (10 kB)
+Collecting faiss-cpu>=1.9.0.post1 (from -r backend\requirements.txt (line 50))
+  Downloading faiss_cpu-1.14.3-cp313-cp313-win_amd64.whl.metadata (7.8 kB)
+Collecting psutil==6.1.0 (from -r backend\requirements.txt (line 53))
+  Using cached psutil-6.1.0-cp37-abi3-win_amd64.whl.metadata (23 kB)
+Collecting starlette<0.39.0,>=0.37.2 (from fastapi==0.115.0->-r backend\requirements.txt (line 2))
+  Using cached starlette-0.38.6-py3-none-any.whl.metadata (6.0 kB)
+Collecting typing-extensions>=4.8.0 (from fastapi==0.115.0->-r backend\requirements.txt (line 2))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting annotated-types>=0.6.0 (from pydantic==2.9.2->-r backend\requirements.txt (line 4))
+  Using cached annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.23.4 (from pydantic==2.9.2->-r backend\requirements.txt (line 4))
+  Downloading pydantic_core-2.23.4-cp313-none-win_amd64.whl.metadata (6.7 kB)
+Collecting click>=7.0 (from uvicorn==0.32.0->uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Using cached click-8.4.2-py3-none-any.whl.metadata (2.6 kB)
+Collecting h11>=0.8 (from uvicorn==0.32.0->uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting SQLAlchemy<3,>=1.4 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading sqlalchemy-2.0.51-cp313-cp313-win_amd64.whl.metadata (9.8 kB)
+Collecting aiohttp<4.0.0,>=3.8.3 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading aiohttp-3.14.3-cp313-cp313-win_amd64.whl.metadata (8.5 kB)
+Collecting langchain-text-splitters<0.4.0,>=0.3.3 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Using cached langchain_text_splitters-0.3.11-py3-none-any.whl.metadata (1.8 kB)
+Collecting langsmith<0.3,>=0.1.17 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Using cached langsmith-0.2.11-py3-none-any.whl.metadata (14 kB)
+Collecting requests<3,>=2 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting jsonpatch<2.0,>=1.33 (from langchain-core==0.3.29->-r backend\requirements.txt (line 11))
+  Downloading jsonpatch-1.33-py2.py3-none-any.whl.metadata (3.0 kB)
+Collecting packaging<25,>=23.2 (from langchain-core==0.3.29->-r backend\requirements.txt (line 11))
+  Downloading packaging-24.2-py3-none-any.whl.metadata (3.2 kB)
+Collecting ollama<1,>=0.4.4 (from langchain-ollama==0.2.2->-r backend\requirements.txt (line 13))
+  Downloading ollama-0.6.2-py3-none-any.whl.metadata (5.8 kB)
+Collecting primp>=0.6.3 (from duckduckgo-search==6.3.0->-r backend\requirements.txt (line 16))
+  Downloading primp-1.3.1-cp310-abi3-win_amd64.whl.metadata (3.8 kB)
+Collecting appdirs (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading appdirs-1.4.4-py2.py3-none-any.whl.metadata (9.0 kB)
+Collecting chardet (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading chardet-7.4.3-cp313-cp313-win_amd64.whl.metadata (9.4 kB)
+Collecting colorama>=0.3 (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)
+Collecting diff-cover>=2.5.0 (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading diff_cover-10.4.1-py3-none-any.whl.metadata (21 kB)
+Collecting Jinja2 (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting pathspec (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading pathspec-1.1.1-py3-none-any.whl.metadata (14 kB)
+Collecting pytest (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading pytest-9.1.1-py3-none-any.whl.metadata (7.6 kB)
+Collecting regex (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading regex-2026.7.19-cp313-cp313-win_amd64.whl.metadata (41 kB)
+Collecting tblib (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading tblib-3.2.2-py3-none-any.whl.metadata (27 kB)
+Collecting tqdm (from sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading tqdm-4.70.0-py3-none-any.whl.metadata (57 kB)
+Collecting pdfminer.six==20231228 (from pdfplumber==0.11.4->-r backend\requirements.txt (line 30))
+  Downloading pdfminer.six-20231228-py3-none-any.whl.metadata (4.2 kB)
+Collecting Pillow>=9.1 (from pdfplumber==0.11.4->-r backend\requirements.txt (line 30))
+  Downloading pillow-12.3.0-cp313-cp313-win_amd64.whl.metadata (9.3 kB)
+Collecting pypdfium2>=4.18.0 (from pdfplumber==0.11.4->-r backend\requirements.txt (line 30))
+  Downloading pypdfium2-5.12.1-py3-none-win_amd64.whl.metadata (70 kB)
+Collecting et-xmlfile (from openpyxl==3.1.5->-r backend\requirements.txt (line 32))
+  Downloading et_xmlfile-2.0.0-py3-none-any.whl.metadata (2.7 kB)
+Collecting python-dateutil>=2.8.2 (from pandas==2.2.3->-r backend\requirements.txt (line 33))
+  Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl.metadata (8.4 kB)
+Collecting pytz>=2020.1 (from pandas==2.2.3->-r backend\requirements.txt (line 33))
+  Downloading pytz-2026.3.post1-py2.py3-none-any.whl.metadata (22 kB)
+Collecting tzdata>=2022.7 (from pandas==2.2.3->-r backend\requirements.txt (line 33))
+  Downloading tzdata-2026.3-py2.py3-none-any.whl.metadata (1.4 kB)
+Collecting soupsieve>1.2 (from beautifulsoup4==4.12.3->-r backend\requirements.txt (line 34))
+  Downloading soupsieve-2.9.1-py3-none-any.whl.metadata (4.6 kB)
+Collecting anyio (from httpx==0.27.2->-r backend\requirements.txt (line 40))
+  Downloading anyio-4.14.2-py3-none-any.whl.metadata (4.6 kB)
+Collecting certifi (from httpx==0.27.2->-r backend\requirements.txt (line 40))
+  Downloading certifi-2026.7.22-py3-none-any.whl.metadata (2.5 kB)
+Collecting httpcore==1.* (from httpx==0.27.2->-r backend\requirements.txt (line 40))
+  Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Collecting idna (from httpx==0.27.2->-r backend\requirements.txt (line 40))
+  Downloading idna-3.18-py3-none-any.whl.metadata (6.1 kB)
+Collecting sniffio (from httpx==0.27.2->-r backend\requirements.txt (line 40))
+  Downloading sniffio-1.3.1-py3-none-any.whl.metadata (3.9 kB)
+Collecting transformers<5.0.0,>=4.41.0 (from sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading transformers-4.57.6-py3-none-any.whl.metadata (43 kB)
+Collecting torch>=1.11.0 (from sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading torch-2.13.0-cp313-cp313-win_amd64.whl.metadata (39 kB)
+Collecting scikit-learn (from sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading scikit_learn-1.9.0-cp313-cp313-win_amd64.whl.metadata (11 kB)
+Collecting scipy (from sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading scipy-1.18.0-cp313-cp313-win_amd64.whl.metadata (61 kB)
+Collecting huggingface-hub>=0.20.0 (from sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading huggingface_hub-1.26.0-py3-none-any.whl.metadata (16 kB)
+Collecting charset-normalizer>=2.0.0 (from pdfminer.six==20231228->pdfplumber==0.11.4->-r backend\requirements.txt (line 30))
+  Downloading charset_normalizer-3.4.9-cp313-cp313-win_amd64.whl.metadata (42 kB)
+Collecting cryptography>=36.0.0 (from pdfminer.six==20231228->pdfplumber==0.11.4->-r backend\requirements.txt (line 30))
+  Downloading cryptography-50.0.0-cp311-abi3-win_amd64.whl.metadata (4.3 kB)
+Collecting httptools>=0.5.0 (from uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Downloading httptools-0.8.0-cp313-cp313-win_amd64.whl.metadata (3.7 kB)
+Collecting watchfiles>=0.13 (from uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Downloading watchfiles-1.2.0-cp313-cp313-win_amd64.whl.metadata (5.0 kB)
+Collecting websockets>=10.4 (from uvicorn[standard]==0.32.0->-r backend\requirements.txt (line 3))
+  Downloading websockets-17.0.1-cp313-cp313-win_amd64.whl.metadata (6.5 kB)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting attrs>=17.3.0 (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading frozenlist-1.8.0-cp313-cp313-win_amd64.whl.metadata (21 kB)
+Collecting multidict<7.0,>=4.5 (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading multidict-6.7.1-cp313-cp313-win_amd64.whl.metadata (5.5 kB)
+Collecting propcache>=0.2.0 (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading propcache-0.5.2-cp313-cp313-win_amd64.whl.metadata (17 kB)
+Collecting yarl<2.0,>=1.17.0 (from aiohttp<4.0.0,>=3.8.3->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading yarl-1.24.5-cp313-cp313-win_amd64.whl.metadata (107 kB)
+Collecting jsonpointer>=1.9 (from jsonpatch<2.0,>=1.33->langchain-core==0.3.29->-r backend\requirements.txt (line 11))
+  Downloading jsonpointer-3.1.1-py3-none-any.whl.metadata (2.4 kB)
+INFO: pip is looking at multiple versions of langchain-text-splitters to determine which version is compatible with other requirements. This could take a while.
+Collecting langchain-text-splitters<0.4.0,>=0.3.3 (from langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading langchain_text_splitters-0.3.10-py3-none-any.whl.metadata (1.9 kB)
+  Downloading langchain_text_splitters-0.3.9-py3-none-any.whl.metadata (1.9 kB)
+  Downloading langchain_text_splitters-0.3.8-py3-none-any.whl.metadata (1.9 kB)
+  Downloading langchain_text_splitters-0.3.7-py3-none-any.whl.metadata (1.9 kB)
+  Downloading langchain_text_splitters-0.3.6-py3-none-any.whl.metadata (1.9 kB)
+  Downloading langchain_text_splitters-0.3.5-py3-none-any.whl.metadata (2.3 kB)
+Collecting orjson<4.0.0,>=3.9.14 (from langsmith<0.3,>=0.1.17->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading orjson-3.11.9-cp313-cp313-win_amd64.whl.metadata (43 kB)
+Collecting requests-toolbelt<2.0.0,>=1.0.0 (from langsmith<0.3,>=0.1.17->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl.metadata (14 kB)
+Collecting urllib3<3,>=1.26 (from requests<3,>=2->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading urllib3-2.7.0-py3-none-any.whl.metadata (6.9 kB)
+Collecting greenlet>=1 (from SQLAlchemy<3,>=1.4->langchain==0.3.14->-r backend\requirements.txt (line 10))
+  Downloading greenlet-3.5.4-cp313-cp313-win_amd64.whl.metadata (3.9 kB)
+Collecting filelock (from transformers<5.0.0,>=4.41.0->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading filelock-3.32.2-py3-none-any.whl.metadata (2.0 kB)
+Collecting huggingface-hub>=0.20.0 (from sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+Collecting tokenizers<=0.23.0,>=0.22.0 (from transformers<5.0.0,>=4.41.0->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl.metadata (7.4 kB)
+Collecting safetensors>=0.4.3 (from transformers<5.0.0,>=4.41.0->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl.metadata (4.2 kB)
+Collecting fsspec>=2023.5.0 (from huggingface-hub>=0.20.0->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading fsspec-2026.7.0-py3-none-any.whl.metadata (10 kB)
+Collecting cffi>=2.0.0 (from cryptography>=36.0.0->pdfminer.six==20231228->pdfplumber==0.11.4->-r backend\requirements.txt (line 30))
+  Downloading cffi-2.1.0-cp313-cp313-win_amd64.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=36.0.0->pdfminer.six==20231228->pdfplumber==0.11.4->-r backend\requirements.txt (line 30))
+  Downloading pycparser-3.0-py3-none-any.whl.metadata (8.2 kB)
+Collecting Pygments<3.0.0,>=2.19.1 (from diff-cover>=2.5.0->sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading pygments-2.20.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting pluggy<2,>=0.13.1 (from diff-cover>=2.5.0->sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Collecting MarkupSafe>=2.0 (from Jinja2->sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading markupsafe-3.0.3-cp313-cp313-win_amd64.whl.metadata (2.8 kB)
+Collecting six>=1.5 (from python-dateutil>=2.8.2->pandas==2.2.3->-r backend\requirements.txt (line 33))
+  Downloading six-1.17.0-py2.py3-none-any.whl.metadata (1.7 kB)
+Collecting setuptools>=77.0.3 (from torch>=1.11.0->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading setuptools-83.0.0-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch>=1.11.0->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch>=1.11.0->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting iniconfig>=1.0.1 (from pytest->sqlfluff==3.2.4->-r backend\requirements.txt (line 25))
+  Downloading iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+Collecting joblib>=1.4.0 (from scikit-learn->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading joblib-1.5.3-py3-none-any.whl.metadata (5.5 kB)
+Collecting narwhals>=2.0.1 (from scikit-learn->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading narwhals-2.24.0-py3-none-any.whl.metadata (15 kB)
+Collecting threadpoolctl>=3.5.0 (from scikit-learn->sentence-transformers==3.3.1->-r backend\requirements.txt (line 49))
+  Downloading threadpoolctl-3.6.0-py3-none-any.whl.metadata (13 kB)
+Downloading fastapi-0.115.0-py3-none-any.whl (94 kB)
+Downloading pydantic-2.9.2-py3-none-any.whl (434 kB)
+Downloading uvicorn-0.32.0-py3-none-any.whl (63 kB)
+Downloading pydantic_settings-2.6.0-py3-none-any.whl (28 kB)
+Downloading python_multipart-0.0.12-py3-none-any.whl (23 kB)
+Downloading numpy-2.2.3-cp313-cp313-win_amd64.whl (12.6 MB)
+   ---------------------------------------- 12.6/12.6 MB 11.0 MB/s  0:00:01
+Downloading langchain-0.3.14-py3-none-any.whl (1.0 MB)
+   ---------------------------------------- 1.0/1.0 MB 18.8 MB/s  0:00:00
+Downloading langchain_core-0.3.29-py3-none-any.whl (411 kB)
+Downloading tenacity-9.0.0-py3-none-any.whl (28 kB)
+Downloading langchain_ollama-0.2.2-py3-none-any.whl (18 kB)
+Downloading duckduckgo_search-6.3.0-py3-none-any.whl (27 kB)
+Downloading pyodbc-5.2.0-cp313-cp313-win_amd64.whl (69 kB)
+Downloading networkx-3.4.2-py3-none-any.whl (1.7 MB)
+   ---------------------------------------- 1.7/1.7 MB 21.9 MB/s  0:00:00
+Downloading sqlfluff-3.2.4-py3-none-any.whl (832 kB)
+   ---------------------------------------- 833.0/833.0 kB 18.6 MB/s  0:00:00
+Downloading sqlparse-0.5.1-py3-none-any.whl (44 kB)
+Downloading pypdf-5.1.0-py3-none-any.whl (297 kB)
+Downloading pdfplumber-0.11.4-py3-none-any.whl (59 kB)
+Downloading python_docx-1.1.2-py3-none-any.whl (244 kB)
+Downloading openpyxl-3.1.5-py2.py3-none-any.whl (250 kB)
+Downloading pandas-2.2.3-cp313-cp313-win_amd64.whl (11.5 MB)
+   ---------------------------------------- 11.5/11.5 MB 47.9 MB/s  0:00:00
+Downloading beautifulsoup4-4.12.3-py3-none-any.whl (147 kB)
+Downloading PyYAML-6.0.2-cp313-cp313-win_amd64.whl (156 kB)
+Downloading lxml-5.3.0-cp313-cp313-win_amd64.whl (3.8 MB)
+   ---------------------------------------- 3.8/3.8 MB 32.4 MB/s  0:00:00
+Downloading python_dotenv-1.0.1-py3-none-any.whl (19 kB)
+Downloading httpx-0.27.2-py3-none-any.whl (76 kB)
+Downloading rank_bm25-0.2.2-py3-none-any.whl (8.6 kB)
+Downloading sentence_transformers-3.3.1-py3-none-any.whl (268 kB)
+Downloading psutil-6.1.0-cp37-abi3-win_amd64.whl (254 kB)
+Downloading pdfminer.six-20231228-py3-none-any.whl (5.6 MB)
+   ---------------------------------------- 5.6/5.6 MB 27.4 MB/s  0:00:00
+Downloading pydantic_core-2.23.4-cp313-none-win_amd64.whl (1.9 MB)
+   ---------------------------------------- 1.9/1.9 MB 31.8 MB/s  0:00:00
+Downloading aiohttp-3.14.3-cp313-cp313-win_amd64.whl (476 kB)
+Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+Downloading jsonpatch-1.33-py2.py3-none-any.whl (12 kB)
+Downloading langchain_text_splitters-0.3.5-py3-none-any.whl (31 kB)
+Downloading langsmith-0.2.11-py3-none-any.whl (326 kB)
+Downloading multidict-6.7.1-cp313-cp313-win_amd64.whl (45 kB)
+Downloading ollama-0.6.2-py3-none-any.whl (15 kB)
+Downloading orjson-3.11.9-cp313-cp313-win_amd64.whl (127 kB)
+Downloading packaging-24.2-py3-none-any.whl (65 kB)
+Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+Downloading charset_normalizer-3.4.9-cp313-cp313-win_amd64.whl (161 kB)
+Downloading idna-3.18-py3-none-any.whl (65 kB)
+Downloading requests_toolbelt-1.0.0-py2.py3-none-any.whl (54 kB)
+Downloading sqlalchemy-2.0.51-cp313-cp313-win_amd64.whl (2.1 MB)
+   ---------------------------------------- 2.1/2.1 MB 32.6 MB/s  0:00:00
+Downloading starlette-0.38.6-py3-none-any.whl (71 kB)
+Downloading anyio-4.14.2-py3-none-any.whl (125 kB)
+Downloading transformers-4.57.6-py3-none-any.whl (12.0 MB)
+   ---------------------------------------- 12.0/12.0 MB 40.8 MB/s  0:00:00
+Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+   ---------------------------------------- 566.4/566.4 kB 9.8 MB/s  0:00:00
+Downloading tokenizers-0.22.2-cp39-abi3-win_amd64.whl (2.7 MB)
+   ---------------------------------------- 2.7/2.7 MB 33.8 MB/s  0:00:00
+Downloading urllib3-2.7.0-py3-none-any.whl (131 kB)
+Downloading yarl-1.24.5-cp313-cp313-win_amd64.whl (97 kB)
+Downloading faiss_cpu-1.14.3-cp313-cp313-win_amd64.whl (16.2 MB)
+   ---------------------------------------- 16.2/16.2 MB 50.1 MB/s  0:00:00
+Downloading aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Downloading aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Downloading certifi-2026.7.22-py3-none-any.whl (136 kB)
+Downloading click-8.4.2-py3-none-any.whl (119 kB)
+Downloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)
+Downloading cryptography-50.0.0-cp311-abi3-win_amd64.whl (3.8 MB)
+   ---------------------------------------- 3.8/3.8 MB 34.2 MB/s  0:00:00
+Downloading cffi-2.1.0-cp313-cp313-win_amd64.whl (185 kB)
+Downloading diff_cover-10.4.1-py3-none-any.whl (59 kB)
+Downloading pluggy-1.6.0-py3-none-any.whl (20 kB)
+Downloading pygments-2.20.0-py3-none-any.whl (1.2 MB)
+   ---------------------------------------- 1.2/1.2 MB 22.2 MB/s  0:00:00
+Downloading chardet-7.4.3-cp313-cp313-win_amd64.whl (944 kB)
+   ---------------------------------------- 944.2/944.2 kB 21.1 MB/s  0:00:00
+Downloading frozenlist-1.8.0-cp313-cp313-win_amd64.whl (43 kB)
+Downloading fsspec-2026.7.0-py3-none-any.whl (206 kB)
+Downloading greenlet-3.5.4-cp313-cp313-win_amd64.whl (247 kB)
+Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+Downloading httptools-0.8.0-cp313-cp313-win_amd64.whl (90 kB)
+Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+Downloading jsonpointer-3.1.1-py3-none-any.whl (7.7 kB)
+Downloading markupsafe-3.0.3-cp313-cp313-win_amd64.whl (15 kB)
+Downloading pillow-12.3.0-cp313-cp313-win_amd64.whl (7.2 MB)
+   ---------------------------------------- 7.2/7.2 MB 47.8 MB/s  0:00:00
+Downloading primp-1.3.1-cp310-abi3-win_amd64.whl (4.7 MB)
+   ---------------------------------------- 4.7/4.7 MB 36.2 MB/s  0:00:00
+Downloading propcache-0.5.2-cp313-cp313-win_amd64.whl (41 kB)
+Downloading pypdfium2-5.12.1-py3-none-win_amd64.whl (3.9 MB)
+   ---------------------------------------- 3.9/3.9 MB 42.8 MB/s  0:00:00
+Downloading python_dateutil-2.9.0.post0-py2.py3-none-any.whl (229 kB)
+Downloading pytz-2026.3.post1-py2.py3-none-any.whl (508 kB)
+Downloading regex-2026.7.19-cp313-cp313-win_amd64.whl (277 kB)
+Downloading safetensors-0.8.0-cp310-abi3-win_amd64.whl (355 kB)
+Downloading six-1.17.0-py2.py3-none-any.whl (11 kB)
+Downloading soupsieve-2.9.1-py3-none-any.whl (37 kB)
+Downloading torch-2.13.0-cp313-cp313-win_amd64.whl (122.1 MB)
+   ---------------------------------------- 122.1/122.1 MB 39.1 MB/s  0:00:03
+Downloading setuptools-83.0.0-py3-none-any.whl (1.0 MB)
+   ---------------------------------------- 1.0/1.0 MB 21.1 MB/s  0:00:00
+Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+   ---------------------------------------- 6.3/6.3 MB 40.5 MB/s  0:00:00
+Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+   ---------------------------------------- 536.2/536.2 kB 11.7 MB/s  0:00:00
+Downloading tqdm-4.70.0-py3-none-any.whl (80 kB)
+Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Downloading tzdata-2026.3-py2.py3-none-any.whl (348 kB)
+Downloading watchfiles-1.2.0-cp313-cp313-win_amd64.whl (288 kB)
+Downloading websockets-17.0.1-cp313-cp313-win_amd64.whl (213 kB)
+Downloading appdirs-1.4.4-py2.py3-none-any.whl (9.6 kB)
+Downloading et_xmlfile-2.0.0-py3-none-any.whl (18 kB)
+Downloading filelock-3.32.2-py3-none-any.whl (98 kB)
+Downloading pathspec-1.1.1-py3-none-any.whl (57 kB)
+Downloading pycparser-3.0-py3-none-any.whl (48 kB)
+Downloading pytest-9.1.1-py3-none-any.whl (386 kB)
+Downloading iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+Downloading scikit_learn-1.9.0-cp313-cp313-win_amd64.whl (8.2 MB)
+   ---------------------------------------- 8.2/8.2 MB 35.6 MB/s  0:00:00
+Downloading joblib-1.5.3-py3-none-any.whl (309 kB)
+Downloading narwhals-2.24.0-py3-none-any.whl (461 kB)
+Downloading scipy-1.18.0-cp313-cp313-win_amd64.whl (36.6 MB)
+   ---------------------------------------- 36.6/36.6 MB 44.1 MB/s  0:00:00
+Downloading threadpoolctl-3.6.0-py3-none-any.whl (18 kB)
+Downloading sniffio-1.3.1-py3-none-any.whl (10 kB)
+Downloading tblib-3.2.2-py3-none-any.whl (12 kB)
+Installing collected packages: pytz, mpmath, appdirs, websockets, urllib3, tzdata, typing-extensions, threadpoolctl, tenacity, tblib, sympy, sqlparse, soupsieve, sniffio, six, setuptools, safetensors, regex, pyyaml, python-multipart, python-dotenv, pypdfium2, pypdf, pyodbc, Pygments, pycparser, psutil, propcache, primp, pluggy, Pillow, pathspec, packaging, orjson, numpy, networkx, narwhals, multidict, MarkupSafe, lxml, jsonpointer, joblib, iniconfig, idna, httptools, h11, greenlet, fsspec, frozenlist, filelock, et-xmlfile, colorama, charset-normalizer, chardet, certifi, attrs, annotated-types, aiohappyeyeballs, yarl, tqdm, SQLAlchemy, scipy, requests, rank-bm25, python-docx, python-dateutil, pytest, pydantic-core, openpyxl, jsonpatch, Jinja2, httpcore, faiss-cpu, click, cffi, beautifulsoup4, anyio, aiosignal, watchfiles, uvicorn, torch, starlette, scikit-learn, requests-toolbelt, pydantic, pandas, huggingface-hub, httpx, duckduckgo-search, diff-cover, cryptography, aiohttp, tokenizers, sqlfluff, pydantic-settings, pdfminer.six, ollama, langsmith, fastapi, transformers, pdfplumber, langchain-core, sentence-transformers, langchain-text-splitters, langchain-ollama, langchain
+
+Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.3 Pillow-12.3.0 Pygments-2.20.0 SQLAlchemy-2.0.51 aiohappyeyeballs-2.7.1 aiohttp-3.14.3 aiosignal-1.4.0 annotated-types-0.8.0 anyio-4.14.2 appdirs-1.4.4 attrs-26.1.0 beautifulsoup4-4.12.3 certifi-2026.7.22 cffi-2.1.0 chardet-7.4.3 charset-normalizer-3.4.9 click-8.4.2 colorama-0.4.6 cryptography-50.0.0 diff-cover-10.4.1 duckduckgo-search-6.3.0 et-xmlfile-2.0.0 faiss-cpu-1.14.3 fastapi-0.115.0 filelock-3.32.2 frozenlist-1.8.0 fsspec-2026.7.0 greenlet-3.5.4 h11-0.16.0 httpcore-1.0.9 httptools-0.8.0 httpx-0.27.2 huggingface-hub-0.36.2 idna-3.18 iniconfig-2.3.0 joblib-1.5.3 jsonpatch-1.33 jsonpointer-3.1.1 langchain-0.3.14 langchain-core-0.3.29 langchain-ollama-0.2.2 langchain-text-splitters-0.3.5 langsmith-0.2.11 lxml-5.3.0 mpmath-1.3.0 multidict-6.7.1 narwhals-2.24.0 networkx-3.4.2 numpy-2.2.3 ollama-0.6.2 openpyxl-3.1.5 orjson-3.11.9 packaging-24.2 pandas-2.2.3 pathspec-1.1.1 pdfminer.six-20231228 pdfplumber-0.11.4 pluggy-1.6.0 primp-1.3.1 propcache-0.5.2 psutil-6.1.0 pycparser-3.0 pydantic-2.9.2 pydantic-core-2.23.4 pydantic-settings-2.6.0 pyodbc-5.2.0 pypdf-5.1.0 pypdfium2-5.12.1 pytest-9.1.1 python-dateutil-2.9.0.post0 python-docx-1.1.2 python-dotenv-1.0.1 python-multipart-0.0.12 pytz-2026.3.post1 pyyaml-6.0.2 rank-bm25-0.2.2 regex-2026.7.19 requests-2.34.2 requests-toolbelt-1.0.0 safetensors-0.8.0 scikit-learn-1.9.0 scipy-1.18.0 sentence-transformers-3.3.1 setuptools-83.0.0 six-1.17.0 sniffio-1.3.1 soupsieve-2.9.1 sqlfluff-3.2.4 sqlparse-0.5.1 starlette-0.38.6 sympy-1.14.0 tblib-3.2.2 tenacity-9.0.0 threadpoolctl-3.6.0 tokenizers-0.22.2 torch-2.13.0 tqdm-4.70.0 transformers-4.57.6 typing-extensions-4.16.0 tzdata-2026.3 urllib3-2.7.0 uvicorn-0.32.0 watchfiles-1.2.0 websockets-17.0.1 yarl-1.24.5
+[ 8:24:18.56] OK: pip install done 
+[ 8:33:28.04] OK: node_modules exist 
+[ 8:33:28.11] OK: .env configured 
+[ 8:33:28.11] Launching backend 
+[ 8:33:33.20] Launching frontend 
+[ 8:33:33.23] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026  8:34:22.79 
+[ 8:34:22.84] OK: venv exists 
+[ 8:34:23.42] OK: packages exist 
+[ 8:34:23.43] OK: node_modules exist 
+[ 8:34:23.48] OK: .env configured 
+[ 8:34:23.48] Launching backend 
+[ 8:34:28.13] Launching frontend 
+[ 8:34:28.15] Both servers launched 
+'ments.txt' is not recognized as an internal or external command,
+operable program or batch file.
+[ 8:41:21.91] OK: pip install done 
+[ 8:41:21.95] OK: packages exist 
+[ 8:41:21.98] OK: node_modules exist 
+[ 8:41:22.04] OK: .env configured 
+[ 8:41:22.05] Launching backend 
+[ 8:41:27.15] Launching frontend 
+[ 8:41:27.17] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026  8:41:34.62 
+[ 8:41:34.66] Preflight start 
+[ 8:41:34.77] python 3.13.9 
+[ 8:41:34.78] MISSING: npm 
+[ 8:41:34.91] ollama present 
+[ 8:41:34.97] Preflight FAILED - aborting before venv 
+ 
+ERPForge startup Sat 08/01/2026  8:41:48.55 
+[ 8:41:48.59] Preflight start 
+[ 8:41:48.70] python 3.13.9 
+[ 8:41:50.00] npm 11.16.0 
+[ 8:41:50.10] ollama present 
+[ 8:41:50.15] Preflight passed 
+[ 8:41:50.15] OK: venv exists 
+[ 8:41:50.76] OK: packages exist 
+[ 8:41:50.77] OK: node_modules exist 
+[ 8:41:50.84] OK: .env configured 
+[ 8:41:50.84] Launching backend 
+[ 8:41:55.18] Launching frontend 
+[ 8:41:55.22] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 21:54:16.85 
+[21:54:16.90] Preflight start 
+[21:54:17.01] python 3.13.9 
+[21:54:18.28] npm 11.16.0 
+[21:54:18.38] ollama present 
+[21:54:18.43] Preflight passed 
+[21:54:18.44] OK: venv exists 
+[21:54:19.03] OK: packages exist 
+[21:54:19.04] OK: node_modules exist 
+[21:54:19.10] OK: .env configured 
+[21:54:19.11] Launching backend 
+[21:54:24.20] Launching frontend 
+[21:54:24.24] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 22:19:07.68 
+[22:19:07.73] Preflight start 
+[22:19:07.86] python 3.13.9 
+[22:19:09.11] npm 11.16.0 
+[22:19:09.21] ollama present 
+[22:19:09.26] Preflight passed 
+[22:19:09.26] OK: venv exists 
+[22:19:09.84] OK: packages exist 
+[22:19:09.84] OK: node_modules exist 
+[22:19:09.91] OK: .env configured 
+[22:19:09.91] Launching backend 
+[22:19:14.15] Launching frontend 
+[22:19:14.19] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 22:23:17.32 
+[22:23:17.37] Preflight start 
+[22:23:17.48] python 3.13.9 
+[22:23:18.78] npm 11.16.0 
+[22:23:18.89] ollama present 
+[22:23:18.95] Preflight passed 
+[22:23:18.96] OK: venv exists 
+[22:23:19.56] OK: packages exist 
+[22:23:19.57] OK: node_modules exist 
+[22:23:19.63] OK: .env configured 
+[22:23:19.63] Launching backend 
+[22:23:24.16] Launching frontend 
+[22:23:24.19] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 22:29:43.74 
+[22:29:43.79] Preflight start 
+[22:29:43.91] python 3.13.9 
+[22:29:45.22] npm 11.16.0 
+[22:29:45.31] ollama present 
+[22:29:45.36] Preflight passed 
+[22:29:45.37] OK: venv exists 
+[22:29:45.93] OK: packages exist 
+[22:29:45.93] OK: node_modules exist 
+[22:29:46.01] OK: .env configured 
+[22:29:46.02] Launching backend 
+[22:29:51.19] Launching frontend 
+[22:29:51.22] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 22:32:52.25 
+[22:32:52.29] Preflight start 
+[22:32:52.39] python 3.13.9 
+[22:32:53.63] npm 11.16.0 
+[22:32:53.73] ollama present 
+[22:32:53.78] Preflight passed 
+[22:32:53.78] OK: venv exists 
+[22:32:54.35] OK: packages exist 
+[22:32:54.35] OK: node_modules exist 
+[22:32:54.41] OK: .env configured 
+[22:32:54.41] Launching backend 
+[22:32:59.19] Launching frontend 
+[22:32:59.23] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 22:37:49.21 
+[22:37:49.25] Preflight start 
+[22:37:49.36] python 3.13.9 
+[22:37:50.53] npm 11.16.0 
+[22:37:50.64] ollama present 
+[22:37:50.70] Preflight passed 
+[22:37:50.70] OK: venv exists 
+[22:37:51.24] OK: packages exist 
+[22:37:51.25] OK: node_modules exist 
+[22:37:51.30] OK: .env configured 
+[22:37:51.32] Launching backend 
+[22:37:56.16] Launching frontend 
+[22:37:56.20] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 22:45:06.20 
+[22:45:06.25] Preflight start 
+[22:45:06.37] python 3.13.9 
+[22:45:07.57] npm 11.16.0 
+[22:45:07.68] ollama present 
+[22:45:07.72] Preflight passed 
+[22:45:07.73] OK: venv exists 
+[22:45:08.28] OK: packages exist 
+[22:45:08.29] OK: node_modules exist 
+[22:45:08.36] OK: .env configured 
+[22:45:08.38] Launching backend 
+[22:45:13.12] Launching frontend 
+[22:45:13.15] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 23:21:28.31 
+[23:21:28.34] Preflight start 
+[23:21:28.46] python 3.13.9 
+[23:21:29.61] npm 11.16.0 
+[23:21:29.72] ollama present 
+[23:21:29.76] Preflight passed 
+[23:21:29.76] OK: venv exists 
+[23:21:30.30] OK: packages exist 
+[23:21:30.31] OK: node_modules exist 
+[23:21:30.36] OK: .env configured 
+[23:21:30.37] Launching backend 
+[23:21:35.17] Launching frontend 
+[23:21:35.20] Both servers launched 
+ 
+ERPForge startup Sat 08/01/2026 23:42:47.72 
+[23:42:47.76] Preflight start 
+[23:42:47.86] python 3.13.9 
+[23:42:49.13] npm 11.16.0 
+[23:42:49.23] ollama present 
+[23:42:49.28] Preflight passed 
+[23:42:49.28] OK: venv exists 
+[23:42:49.81] OK: packages exist 
+[23:42:49.82] OK: node_modules exist 
+[23:42:49.87] OK: .env configured 
+[23:42:49.87] Launching backend 
+[23:42:54.21] Launching frontend 
+[23:42:54.24] Both servers launched 
+ 
+ERPForge startup Sun 08/02/2026  0:50:24.76 
+[ 0:50:24.79] Preflight start 
+[ 0:50:24.90] python 3.13.9 
+[ 0:50:26.12] npm 11.16.0 
+[ 0:50:26.22] ollama present 
+[ 0:50:26.27] Preflight passed 
+[ 0:50:26.27] OK: venv exists 
+[ 0:50:26.83] OK: packages exist 
+[ 0:50:26.83] OK: node_modules exist 
+[ 0:50:26.88] OK: .env configured 
+[ 0:50:26.88] Launching backend 
+[ 0:50:31.19] Launching frontend 
+[ 0:50:31.21] Both servers launched 

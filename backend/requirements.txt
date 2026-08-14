@@ -1,0 +1,53 @@
+# ===== Core web framework =====
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+pydantic-settings==2.6.0
+python-multipart==0.0.12
+
+# ===== LLM orchestration =====
+numpy==2.2.3
+langchain==0.3.14
+langchain-core==0.3.29
+# LLM provider — Ollama only (local, no API key).
+langchain-ollama==0.2.2
+
+# ===== Web search (RAG retrieval) =====
+duckduckgo-search==6.3.0
+
+# ===== Database =====
+pyodbc==5.2.0
+
+# ===== Graph reasoning =====
+networkx==3.4.2
+
+# ===== SQL formatting & validation =====
+sqlfluff==3.2.4
+sqlparse==0.5.1
+
+# ===== Multi-format document ingestion =====
+pypdf==5.1.0
+pdfplumber==0.11.4
+python-docx==1.1.2
+openpyxl==3.1.5
+pandas==2.2.3
+beautifulsoup4==4.12.3
+pyyaml==6.0.2
+lxml==5.3.0
+
+# ===== Utilities =====
+python-dotenv==1.0.1
+httpx==0.27.2
+tenacity==9.0.0
+
+# ===== Advanced retrieval (hybrid RAG + re-ranker) =====
+# Required — pure Python, always installs, powers sparse (BM25) retrieval:
+rank-bm25==0.2.2
+# Optional — enable dense retrieval + cross-encoder re-ranking. Heavier (pulls
+# torch). If these fail to install, ERPForge degrades gracefully to BM25/keyword:
+#   pip install sentence-transformers==3.3.1 "faiss-cpu>=1.9.0.post1"
+sentence-transformers==3.3.1 ; python_version >= "3.9"
+faiss-cpu>=1.9.0.post1 ; python_version >= "3.9"
+# Optional — richer resource metrics (process RSS + CPU%) in the scalability
+# profiler. Falls back to tracemalloc-only if absent:
+psutil==6.1.0
